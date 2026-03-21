@@ -32,7 +32,7 @@
 - [[Дополнительная спецификация]] - нефункциональные требования
 - [[Схема базы данных]] - структура БД оранжереи
 - [Сайт проекта (GitHub Pages)](https://hryhalex.github.io/supermodels-app-code/)
-- [[Презентация проекта]] - ссылка на презентацию
+- [Презентация проекта (Canva)](https://www.canva.com/design/DAHEm4o4XAM/LTDKvLl83P5c9ai2H2cdNw/edit?utm_content=DAHEm4o4XAM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [[Общий отчет по лабораторной]] - ссылка на отчет
 - [[Репозиторий проекта]] - ссылка на второй репозиторий с кодом
 - [Распределение задач](https://github.com/orgs/fpmi-tpmp2026/projects/4) - кто что делает в командном проекте
